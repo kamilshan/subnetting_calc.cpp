@@ -1,0 +1,7 @@
+📂 Final Repo Layout
+subnetting-calculator/
+│
+├── subnet.cpp
+├── README.md
+├── Makefile
+└── .gitignore
